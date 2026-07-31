@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | PrimeFX</title>
+
+    <meta name="description" content="Create your PrimeFX trading account securely.">
+
+    <link rel="stylesheet" href="css/register.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+
+<div class="background-glow glow-two"></div>
+
+<main class="register-page">
+
+    <div class="register-container">
+
+        <!-- Left Side -->
+
+        <div class="register-info">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <span>PrimeFX</span>
+
+            </div>
+
+            <h1>
+
+                Start Trading With Confidence
+
+            </h1>
+
+            <p>
+
+                Create your secure PrimeFX account to access forex trading,
+                account management, deposits, withdrawals, and your personal dashboard.
+
+            </p>
+
+            <div class="feature-list">
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>Bank-Level Security</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-envelope-circle-check"></i>
+
+                    <span>Email Verification</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <span>Encrypted Authentication</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+
+                    <span>Works On Mobile & Desktop</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="register-card">
+
+            <h2>Create Account</h2>
+
+            <p class="card-text">
+
+                Fill in your details below.
+
+            </p>
+
+            <form id="registerForm" novalidate>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+
+                            Full Name
+
+                        </label>
+
+                        <input
+                        type="text"
+                        id="fullName"
+                        placeholder="John Doe"
+                        autocomplete="name"
+                        required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="username">
+
+                            Username
+
+                        </label>
+
+                        <input
+                        type="text"
+                        id="username"
+                        placeholder="johndoe"
+                        autocomplete="username"
+                        required>
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">
+
+                        Email Address
+
+                    </label>
+
+                    <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                    autocomplete="email"
+                    required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="phone">
+
+                        Phone Number
+
+                    </label>
+
+                    <input
+                    type="tel"
+                    id="phone"
+                    placeholder="+1 234 567 890"
+                    autocomplete="tel"
+                    required>
+
+                </div>
+                                <div class="form-group">
+
+                    <label for="country">
+
+                        Country
+
+                    </label>
+
+                    <select id="country" required>
+
+                        <option value="">Select Your Country</option>
+
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Germany">Germany</option>
+                        <option value="France">France</option>
+                        <option value="Italy">Italy</option>
+                        <option value="Spain">Spain</option>
+                        <option value="Netherlands">Netherlands</option>
+                        <option value="Belgium">Belgium</option>
+                        <option value="Switzerland">Switzerland</option>
+                        <option value="Sweden">Sweden</option>
+                        <option value="Norway">Norway</option>
+                        <option value="Denmark">Denmark</option>
+                        <option value="Finland">Finland</option>
+                        <option value="Ireland">Ireland</option>
+                        <option value="Nigeria">Nigeria</option>
+                        <option value="Ghana">Ghana</option>
+                        <option value="Kenya">Kenya</option>
+                        <option value="South Africa">South Africa</option>
+                        <option value="India">India</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="China">China</option>
+                        <option value="Japan">Japan</option>
+                        <option value="Singapore">Singapore</option>
+                        <option value="Malaysia">Malaysia</option>
+                        <option value="United Arab Emirates">United Arab Emirates</option>
+                        <option value="Saudi Arabia">Saudi Arabia</option>
+                        <option value="Brazil">Brazil</option>
+                        <option value="Mexico">Mexico</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="password">
+
+                            Password
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                            type="password"
+                            id="password"
+                            placeholder="Create Password"
+                            autocomplete="new-password"
+                            required>
+
+                            <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="password">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+
+                            Confirm Password
+
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm Password"
+                            autocomplete="new-password"
+                            required>
+
+                            <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="confirmPassword">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="password-strength">
+
+                    <div class="strength-bar">
+
+                        <span id="strengthFill"></span>
+
+                    </div>
+
+                    <small id="strengthText">
+
+                        Password strength
+
+                    </small>
+
+                </div>
+
+                <div class="checkbox-group">
+
+                    <label>
+
+                        <input
+                        type="checkbox"
+                        id="terms"
+                        required>
+
+                        <span>
+
+                            I agree to the
+
+                            <a href="#">Terms & Conditions</a>
+
+                            and
+
+                            <a href="#">Privacy Policy</a>
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+                <div id="message" class="message"></div>
+
+                <button
+                type="submit"
+                class="register-btn">
+
+                    <span class="btn-text">
+
+                        Create Account
+
+                    </span>
+
+                    <span class="btn-loader"></span>
+
+                </button>
+
+                <div class="divider">
+
+                    <span>OR</span>
+
+                </div>
+
+                <p class="login-link">
+
+                    Already have an account?
+
+                    <a href="login.html">
+
+                        Login
+
+                    </a>
+
+                </p>
+                            <div class="security-section">
+
+                <div class="security-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div>
+
+                        <h3>Secure Registration</h3>
+
+                        <p>Your personal information is protected with industry-standard encryption.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="security-card">
+
+                    <i class="fa-solid fa-envelope-circle-check"></i>
+
+                    <div>
+
+                        <h3>Email Verification</h3>
+
+                        <p>You'll verify your email before accessing your trading dashboard.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="security-card">
+
+                    <i class="fa-solid fa-user-lock"></i>
+
+                    <div>
+
+                        <h3>Private Account</h3>
+
+                        <p>Only you can access your account using your verified login details.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="back-home">
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back to Home
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+
+    <p>
+
+        &copy; 2026 PrimeFX. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<script type="module" src="js/register.js"></script>
+
+</body>
+
+</html>

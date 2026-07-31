@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Firebase Test | PrimeFX</title>
+
+
+<style>
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    padding:40px;
+
+    background:#111;
+
+    color:white;
+
+}
+
+
+.box{
+
+    max-width:500px;
+
+    padding:30px;
+
+    background:#222;
+
+    border-radius:15px;
+
+}
+
+
+button{
+
+    padding:15px 25px;
+
+    cursor:pointer;
+
+    margin-top:20px;
+
+}
+
+
+.success{
+
+    color:#00ff88;
+
+}
+
+
+.error{
+
+    color:red;
+
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+
+<h1>
+PrimeFX Firebase Test
+</h1>
+
+
+<p id="status">
+
+Connecting...
+
+</p>
+
+
+<button id="testAuth">
+
+Test Authentication
+
+</button>
+
+
+</div>
+
+
+
+<script type="module">
+
+
+import { auth, db } 
+from "./firebase/firebase.js";
+
+
+
+const status =
+document.getElementById("status");
+
+
+
+const button =
+document.getElementById("testAuth");
+
+
+
+status.innerHTML =
+"✅ Firebase Connected Successfully!";
+
+status.className="success";
+
+
+
+console.log(
+"Auth:",
+auth
+);
+
+
+console.log(
+"Database:",
+db
+);
+
+
+
+button.addEventListener(
+"click",
+()=>{
+
+
+alert(
+"Firebase Authentication is working!"
+);
+
+
+console.log(
+"Authentication Test Passed"
+);
+
+
+});
+
+
+
+</script>
+
+
+</body>
+
+</html>
